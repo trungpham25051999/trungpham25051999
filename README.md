@@ -28,10 +28,10 @@ Agent ──TCP + length-prefixed Protobuf──► HAProxy (TLS 1.3) ──► 
 
 ## 🛠️ Tech
 
-**Languages:** C++20 · C · Python (test tooling) · SQL · Bash
-**Systems:** Linux, epoll, nonblocking sockets, eventfd, RAII ownership, thread pools
-**Data & messaging:** Kafka / Redpanda (librdkafka), Protobuf, ClickHouse, PostgreSQL (libpq), SQLite
-**Tooling:** CMake, GCC/Clang, AddressSanitizer/UBSan, CTest, GitHub Actions, Docker Compose, HAProxy/TLS
+- **Languages:** C++20 · C · Python (test tooling) · SQL · Bash
+- **Systems:** Linux, epoll, nonblocking sockets, eventfd, RAII ownership, thread pools
+- **Data & messaging:** Kafka / Redpanda (librdkafka), Protobuf, ClickHouse, PostgreSQL (libpq), SQLite
+- **Tooling:** CMake, GCC/Clang, AddressSanitizer/UBSan, CTest, GitHub Actions, Docker Compose, HAProxy/TLS
 
 ## 📌 How I work
 
